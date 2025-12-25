@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Serilog" Version="4.3.1-dev-02395" />
+    <PackageReference Include="System.Management" Version="10.0.1" />
+    <PackageReference Include="Vanara.PInvoke.IpHlpApi" Version="4.2.1" />
+    <PackageReference Include="Vanara.PInvoke.Kernel32" Version="4.2.1" />
+    <PackageReference Include="Vanara.PInvoke.Security" Version="4.2.1" />
+    <PackageReference Include="Vanara.PInvoke.Shell32" Version="4.2.1" />
+    <PackageReference Include="Vanara.PInvoke.User32" Version="4.2.1" />
+    <PackageReference Include="Vanara.PInvoke.Ws2_32" Version="4.2.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Ujhhgtg.Library\Ujhhgtg.Library.csproj" />
+  </ItemGroup>
+
+</Project>
